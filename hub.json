@@ -1,0 +1,7 @@
+{
+ "version": "1.0.2",
+ "notes": "Тест автообновления.",
+ "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v1.0.2/AtomHubSetup.exe",
+ "size": 27205461,
+ "sha256": "2f49d39f1a050c820ada70fc369166384cc883e009b5bbc5cd2d0aa0e3d0ef3a"
+}
