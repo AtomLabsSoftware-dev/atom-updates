@@ -1,7 +1,7 @@
 {
- "version": "2.0",
+ "version": "3.0.0",
  "notes": "BETA",
- "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v2.0/AtomHubSetup.exe",
- "size": 27273106,
- "sha256": "68a7c5fd98a758abae8f4c08dab14b4f6fa935c8ea5fda897a0e381def12fa79"
+ "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.0/AtomHubSetup.exe",
+ "size": 27620282,
+ "sha256": "683f6845bb61deb8b32dced19f768f5df6fc190746e9ba0371afc0d9657e7eb2"
 }
