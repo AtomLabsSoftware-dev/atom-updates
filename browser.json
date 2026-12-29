@@ -1,0 +1,7 @@
+{
+ "version": "1.2",
+ "notes": "Тест автообновления.",
+ "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/browser-v1.2/AtomBrowserSetup.exe",
+ "size": 153428361,
+ "sha256": "5e1cf6d8e7faa76b6f62cac3b4308d4ec371741957c13646996810a99ef7457d"
+}
