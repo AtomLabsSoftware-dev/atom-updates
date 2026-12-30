@@ -1,9 +1,9 @@
 {
- "version": "3.0.2",
- "notes": "Обновлены: ATOM CALENDAR 2.0.1, ATOM ANTIVIRUS 2.0.1, ATOM BROWSER 2.0.1, ATOM CRM 2.0.1, ATOM CODE 2.0.1, ATOM PHONE 2.0.1, ATOM NOTES 2.0.1, ATOM DESIGNER 2.0.1, ATOM KEYPASS 2.0.1, ATOM SHIELD 2.0.1",
- "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.2/AtomHubSetup.exe",
- "size": 38655795,
- "sha256": "f56955f7f36212b79231e5c41d310ff37e858d2b65d4b432dfc8e490045bb804",
+ "version": "3.0.3",
+ "notes": "Изменения в ATOM HUB",
+ "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.3/AtomHubSetup.exe",
+ "size": 38669563,
+ "sha256": "edd7cb2ad2e404909d9b8497ac17a3366317901a5c7a1a9239af987a269900dc",
  "apps": {
   "calendar": {
    "version": "2.0.1",
