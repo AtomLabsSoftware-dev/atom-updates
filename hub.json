@@ -1,7 +1,49 @@
 {
- "version": "3.0.1",
- "notes": "BETA",
- "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.1/AtomHubSetup.exe",
- "size": 29477909,
- "sha256": "1a6303845aee75254d69f35c4e8147312e553bf043dc8e24c2042a3eea2612de"
+ "version": "3.0.2",
+ "notes": "Обновлены: ATOM CALENDAR 2.0.1, ATOM ANTIVIRUS 2.0.1, ATOM BROWSER 2.0.1, ATOM CRM 2.0.1, ATOM CODE 2.0.1, ATOM PHONE 2.0.1, ATOM NOTES 2.0.1, ATOM DESIGNER 2.0.1, ATOM KEYPASS 2.0.1, ATOM SHIELD 2.0.1",
+ "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.2/AtomHubSetup.exe",
+ "size": 38655795,
+ "sha256": "f56955f7f36212b79231e5c41d310ff37e858d2b65d4b432dfc8e490045bb804",
+ "apps": {
+  "calendar": {
+   "version": "2.0.1",
+   "hash": "27712e5c409f08754411c8cfcd6e1aa35b21fd357c10cc6dd6faee8def4f0d00"
+  },
+  "antivirus": {
+   "version": "2.0.1",
+   "hash": "f87073cd5a775d42794d21db60402d2daad968f815260cb7ed7d9ef12436cc6e"
+  },
+  "browser": {
+   "version": "2.0.1",
+   "hash": "bf850d69891344341cff2f976d5a9ef6f50f7a916571ac5c5fbe884171e9b0a1"
+  },
+  "crm": {
+   "version": "2.0.1",
+   "hash": "aa143a29a239e1d20dcd6ae0a850fb4964d21d6f067c937170c7f19b253eca3e"
+  },
+  "code": {
+   "version": "2.0.1",
+   "hash": "ab1e7f4e5a8c6de604e7ff652eb0843c44cf3daac8e4f87038cbbd69e8b8a628"
+  },
+  "phone": {
+   "version": "2.0.1",
+   "hash": "23f118d09d7d918384fc6ea635ed253a420336be32cc2fb141ecfc4cf8f17c21"
+  },
+  "notes": {
+   "version": "2.0.1",
+   "hash": "57f61441878d4c3bfd78aee837d9bd28df9015b6a5b53f2b3c3e98e09898ed74"
+  },
+  "designer": {
+   "version": "2.0.1",
+   "hash": "166eca7799227618223055ec9d161763076c56b12e1b31085c47efaa4f31ec80"
+  },
+  "keypass": {
+   "version": "2.0.1",
+   "hash": "4644973b57010eff71cde84ba198796107ef08135e59230a842a25fc42fff02b"
+  },
+  "shield": {
+   "version": "2.0.1",
+   "hash": "563506c634b1daf35e90ed53c6d110796016dc51ef5dacc0a203167fb8cfe23a"
+  }
+ }
 }
