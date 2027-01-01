@@ -1,9 +1,9 @@
 {
- "version": "3.0.7",
- "notes": "Изменения в ATOM HUB",
- "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.7/AtomHubSetup.exe",
- "size": 40594482,
- "sha256": "75ade6214f027c4e55df1ca3837225246a83afd388f987db12fbfaa2a07d2072",
+ "version": "3.0.8",
+ "notes": "Обновлены: music 1.0.0",
+ "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.8/AtomHubSetup.exe",
+ "size": 56541448,
+ "sha256": "819886b9d0f3b7d37c452fba9660589609ba7d900fd724914cee6f82e7679012",
  "apps": {
   "calendar": {
    "version": "2.0.1",
@@ -24,6 +24,10 @@
   "code": {
    "version": "2.0.1",
    "hash": "ab1e7f4e5a8c6de604e7ff652eb0843c44cf3daac8e4f87038cbbd69e8b8a628"
+  },
+  "music": {
+   "version": "1.0.0",
+   "hash": "9181db067890d2fe45e1f5fe02c7959c1d1a10155f660d102cc50342677fc0d2"
   },
   "phone": {
    "version": "2.0.1",
