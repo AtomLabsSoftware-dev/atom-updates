@@ -1,9 +1,9 @@
 {
- "version": "3.0.5",
+ "version": "3.0.6",
  "notes": "Изменения в ATOM HUB",
- "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.5/AtomHubSetup.exe",
- "size": 414462890,
- "sha256": "b97488e75bbc9e23896aeac7347b10708af85e33c76d018b1306b549e8091e20",
+ "url": "https://github.com/AtomLabsSoftware-dev/atom-updates/releases/download/hub-v3.0.6/AtomHubSetup.exe",
+ "size": 40594398,
+ "sha256": "79628388d4d45869852c73a887688ff9601b4a571cdeca03abf107b886802f6c",
  "apps": {
   "calendar": {
    "version": "2.0.1",
